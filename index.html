@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>2026 吉隆坡 7 天 6 夜自由行攻略 | 4/4 – 4/10</title>
-  <meta name="description" content="2026年4月4日至4月10日馬來西亞吉隆坡 7 天 6 夜自由行完整行程、美食推薦、交通動線與旅遊檢查清單。" />
+  <meta name="description" content="2026年4月4日至4月10日馬來西亞吉隆坡 7 天 6 夜自由行完整行程、費用預算計算器與分類行前檢查清單。" />
 
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -14,7 +14,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
 
-  <!-- Font Awesome for crisp travel & map icons -->
+  <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
   <script>
@@ -37,7 +37,7 @@
   </script>
 
   <style>
-    /* Custom scrollbar hiding for horizontal day tabs on mobile */
+    /* Hide scrollbar for horizontal pill scrolling on mobile */
     .no-scrollbar::-webkit-scrollbar {
       display: none;
     }
@@ -46,13 +46,28 @@
       scrollbar-width: none;
     }
 
-    /* Subtle tropical pattern overlay for hero */
+    /* Tropical luxury dot pattern for hero header */
     .hero-pattern {
       background-color: #064E3B;
       background-image: radial-gradient(rgba(217, 119, 6, 0.16) 1px, transparent 1px),
                         radial-gradient(rgba(255, 255, 255, 0.06) 1px, #064E3B 1px);
       background-size: 28px 28px;
       background-position: 0 0, 14px 14px;
+    }
+
+    /* Smooth fade-in animation for tab switching */
+    @keyframes tabFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .tab-panel-animate {
+      animation: tabFadeIn 0.25s ease-out forwards;
     }
 
     /* Print optimization */
@@ -76,7 +91,7 @@
 
 <body class="bg-creamBg text-stone-800 antialiased selection:bg-amber-200 selection:text-emerald-950">
 
-  <!-- Toast Notification (replaces alert()) -->
+  <!-- Toast Notification (Replaces alert()) -->
   <div id="toast" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-300 translate-y-2 opacity-0">
     <div class="bg-emeraldDeep text-white px-4 py-3 rounded-2xl shadow-xl border border-amber-500/30 flex items-center gap-2.5 text-sm font-medium">
       <i class="fa-solid fa-circle-check text-amber-400"></i>
@@ -86,16 +101,15 @@
 
   <!-- HERO HEADER SECTION -->
   <header class="hero-pattern text-white relative overflow-hidden">
-    <!-- Decorative soft glow -->
     <div class="absolute -top-24 -right-24 w-72 h-72 bg-amber-500/20 rounded-full blur-3xl pointer-events-none"></div>
     <div class="absolute -bottom-24 -left-24 w-72 h-72 bg-emerald-400/10 rounded-full blur-3xl pointer-events-none"></div>
 
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-8 pb-10 sm:pt-12 sm:pb-14 relative z-10">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 pt-8 pb-9 sm:pt-11 sm:pb-12 relative z-10">
       <!-- Top Badge & Print Action -->
-      <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+      <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
         <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-amber-300 text-xs sm:text-sm font-semibold tracking-wide">
           <i class="fa-solid fa-plane-departure"></i>
-          2026 KUALA LUMPUR TRIP
+          2026 KUALA LUMPUR TRAVEL GUIDE
         </span>
 
         <button onclick="window.print()" class="no-print inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 active:scale-95 transition text-xs sm:text-sm font-medium text-stone-100 border border-white/15">
@@ -105,11 +119,11 @@
       </div>
 
       <!-- Main Title -->
-      <h1 class="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-3">
-        2026 吉隆坡 7 天 6 夜自由行攻略
+      <h1 class="text-2xl sm:text-4xl md:text-5xl font-black tracking-tight leading-tight text-white mb-2.5">
+        2026 吉隆坡 7 天 6 夜順路自由行
       </h1>
-      <p class="text-emerald-100/90 text-sm sm:text-base max-w-2xl leading-relaxed mb-7">
-        出發日期：<span class="font-bold text-amber-300">2026/4/4 (六) – 4/10 (五)</span> ｜ 以武吉免登與老城區交界為基地，串聯文化古蹟、地標夜景、避暑山城與馬六甲海峽風情。
+      <p class="text-emerald-100/90 text-sm sm:text-base max-w-2xl leading-relaxed mb-6">
+        出發日期：<span class="font-bold text-amber-300">2026/4/4 (六) – 4/10 (五)</span> ｜ 串聯市區文化美食、雙塔夜景與兩大 Klook 專車一日遊。
       </p>
 
       <!-- Flight & Hotel Info Grid -->
@@ -142,7 +156,7 @@
         <div class="bg-amber-500/15 backdrop-blur-md border border-amber-400/35 rounded-2xl p-4 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between text-xs text-amber-300 font-semibold mb-1">
-              <span>6 晚住宿基地</span>
+              <span>6 晚住宿基地 ・ 武吉免登旁</span>
               <i class="fa-solid fa-hotel"></i>
             </div>
             <div class="text-base sm:text-lg font-bold text-white leading-snug">
@@ -160,596 +174,878 @@
     </div>
   </header>
 
-  <!-- STICKY NAVIGATION & FILTER BAR -->
-  <nav class="no-print sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-stone-200 shadow-sm">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-3">
-      <!-- Day Filter Pills -->
-      <div id="day-tabs" class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar py-1" role="tablist" aria-label="行程天數篩選">
-        <button data-filter="all" class="filter-btn active shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emeraldLuxury text-white shadow-sm transition">
-          全部 7 天
+  <!-- STICKY PRIMARY TAB NAVIGATION BAR -->
+  <nav id="main-tab-nav" class="no-print sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-stone-200 shadow-sm">
+    <div class="max-w-5xl mx-auto px-3 sm:px-6">
+      <div class="grid grid-cols-3 gap-1.5 sm:gap-3 py-2.5" role="tablist" aria-label="旅遊手冊主分頁">
+        <!-- Tab 1: Itinerary -->
+        <button type="button" role="tab" id="tab-btn-itinerary" data-tab="itinerary" aria-selected="true"
+                class="main-tab-btn flex items-center justify-center gap-2 py-2.5 px-3 rounded-2xl text-xs sm:text-base font-extrabold transition-all bg-emeraldLuxury text-white shadow-sm">
+          <span>📅</span>
+          <span>每日行程</span>
         </button>
-        <button data-filter="day-1" class="filter-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">
-          Day 1 (4/4)
+
+        <!-- Tab 2: Budget -->
+        <button type="button" role="tab" id="tab-btn-budget" data-tab="budget" aria-selected="false"
+                class="main-tab-btn flex items-center justify-center gap-2 py-2.5 px-3 rounded-2xl text-xs sm:text-base font-bold transition-all bg-stone-100 text-stone-700 hover:bg-stone-200/80">
+          <span>💰</span>
+          <span>費用總覽</span>
+          <span id="nav-budget-badge" class="hidden md:inline-block bg-amber-500/20 text-amber-800 text-xs px-2 py-0.5 rounded-full font-extrabold">NT$23,395</span>
         </button>
-        <button data-filter="day-2" class="filter-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">
-          Day 2 (4/5)
-        </button>
-        <button data-filter="day-3" class="filter-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">
-          Day 3 (4/6)
-        </button>
-        <button data-filter="day-4" class="filter-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">
-          Day 4 (4/7)
-        </button>
-        <button data-filter="day-5" class="filter-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">
-          Day 5 (4/8)
-        </button>
-        <button data-filter="day-6" class="filter-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">
-          Day 6 (4/9)
-        </button>
-        <button data-filter="day-7" class="filter-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">
-          Day 7 (4/10)
+
+        <!-- Tab 3: Checklist -->
+        <button type="button" role="tab" id="tab-btn-checklist" data-tab="checklist" aria-selected="false"
+                class="main-tab-btn flex items-center justify-center gap-2 py-2.5 px-3 rounded-2xl text-xs sm:text-base font-bold transition-all bg-stone-100 text-stone-700 hover:bg-stone-200/80">
+          <span>🧳</span>
+          <span>行前清單</span>
+          <span id="nav-progress-badge" class="bg-goldAccent text-white text-[11px] px-2 py-0.5 rounded-full font-extrabold">0%</span>
         </button>
       </div>
-
-      <!-- Quick Jump to Checklist Button -->
-      <a href="#checklist-section" class="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-xs sm:text-sm transition">
-        <i class="fa-solid fa-list-check text-goldAccent"></i>
-        <span class="hidden sm:inline">行前清單</span>
-        <span id="nav-progress-badge" class="bg-goldAccent text-white text-[11px] px-1.5 py-0.5 rounded-full">0%</span>
-      </a>
     </div>
   </nav>
 
   <!-- MAIN CONTENT CONTAINER -->
-  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-10">
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 py-7 sm:py-9">
 
-    <!-- ROUTE OVERVIEW BANNER -->
-    <section class="bg-white rounded-3xl p-5 sm:p-6 border border-stone-200/80 shadow-sm">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-goldAccent">順路動線總覽</span>
-          <h2 class="text-lg sm:text-xl font-extrabold text-emeraldLuxury mt-0.5">不走回頭路的吉隆坡與雙城精華路線</h2>
-        </div>
-        <div class="flex flex-wrap gap-2 text-xs font-semibold">
-          <span class="px-3 py-1.5 rounded-full bg-emerald-50 text-emeraldLuxury border border-emerald-200">市區老城＋地標</span>
-          <span class="px-3 py-1.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200">雲頂高原避暑</span>
-          <span class="px-3 py-1.5 rounded-full bg-stone-100 text-stone-700 border border-stone-200">馬六甲古城巡禮</span>
-        </div>
-      </div>
-    </section>
+    <!-- ===================================================================== -->
+    <!-- TAB 1: 📅 每日行程 (ITINERARY)                                         -->
+    <!-- ===================================================================== -->
+    <div id="panel-itinerary" role="tabpanel" aria-labelledby="tab-btn-itinerary" class="tab-panel tab-panel-animate space-y-6">
 
-    <!-- DAILY ITINERARY CARDS CONTAINER -->
-    <section id="itinerary-container" class="space-y-6">
-
-      <!-- DAY 1 -->
-      <article id="day-1" class="day-card bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden transition-all">
-        <div class="bg-emeraldLuxury text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-3">
-          <div class="flex items-center gap-3">
-            <span class="px-3 py-1 rounded-xl bg-amber-500 text-emerald-950 font-black text-sm">DAY 1</span>
-            <div>
-              <p class="text-xs text-amber-300 font-semibold">2026/4/4 (六) ・ 抵達日</p>
-              <h3 class="text-lg sm:text-xl font-bold">抵達吉隆坡、入住安頓與武吉免登初體驗</h3>
-            </div>
+      <!-- Route Summary & Day Filter Pills -->
+      <div class="bg-white rounded-3xl p-4 sm:p-5 border border-stone-200/90 shadow-sm space-y-3.5">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <span class="w-2.5 h-2.5 rounded-full bg-goldAccent"></span>
+            <h2 class="text-sm sm:text-base font-extrabold text-emeraldLuxury">7 天 6 夜順路動線篩選</h2>
           </div>
-          <span class="text-xs bg-white/15 px-3 py-1 rounded-full font-medium">
-            <i class="fa-solid fa-route mr-1 text-amber-300"></i>機場 ➔ 武吉免登
-          </span>
+          <span class="text-xs text-stone-500">點擊天數可單獨檢視該日行程</span>
         </div>
 
-        <div class="p-5 sm:p-7 space-y-5">
-          <!-- Stop 1 -->
-          <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
-            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-stone-100 text-stone-700 text-xs font-bold">16:10 – 18:30 傍晚</span>
-                <h4 class="font-bold text-base sm:text-lg text-stone-900">抵達 KUL 機場 ➔ 入住飯店安頓</h4>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Urban+Suites+%40+Swiss+Garden+Residence+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
-                <i class="fa-solid fa-map-location-dot"></i> 開啟 Google Maps
-              </a>
-            </div>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              16:10 落地吉隆坡國際機場（KLIA），辦理入境並領取行李後，可搭乘機場快線（KLIA Ekspres）至 KL Sentral 轉乘，或直接用 Grab 叫車前往 <strong class="text-stone-800">Urban Suites @ Swiss Garden Residence</strong> 辦理入住與稍作整頓。
-            </p>
-          </div>
-
-          <!-- Stop 2 -->
-          <div class="relative pl-6 border-l-2 border-amber-300 space-y-2">
-            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-goldAccent border-2 border-white"></div>
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">19:00 – 21:30 晚餐＆夜逛</span>
-                <h4 class="font-bold text-base sm:text-lg text-stone-900">亞羅街夜市 Jalan Alor ＆ 武吉免登商圈</h4>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Jalan+Alor+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
-                <i class="fa-solid fa-map-location-dot"></i> 開啟 Google Maps
-              </a>
-            </div>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              從飯店步行或短程搭車即可抵達吉隆坡最具代表性的美食街，感受熱鬧的南洋大排檔夜生活；吃飽後可順道散步逛逛 <strong class="text-stone-800">武吉免登（Bukit Bintang）</strong> 街區熟悉環境。
-            </p>
-            <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-3.5 text-xs sm:text-sm text-stone-700 flex flex-wrap gap-x-4 gap-y-1.5">
-              <span class="font-bold text-amber-900"><i class="fa-solid fa-utensils mr-1.5 text-goldAccent"></i>必吃推薦：</span>
-              <span>炭烤沙爹串</span>
-              <span>•</span>
-              <span>鐵板燒魔鬼魚</span>
-              <span>•</span>
-              <span>鑊氣炒粿條</span>
-              <span>•</span>
-              <span>現剖椰子水 / 拉茶</span>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- DAY 2 -->
-      <article id="day-2" class="day-card bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden transition-all">
-        <div class="bg-emeraldLuxury text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-3">
-          <div class="flex items-center gap-3">
-            <span class="px-3 py-1 rounded-xl bg-amber-500 text-emerald-950 font-black text-sm">DAY 2</span>
-            <div>
-              <p class="text-xs text-amber-300 font-semibold">2026/4/5 (日) ・ 老城區步行線</p>
-              <h3 class="text-lg sm:text-xl font-bold">老城區文化巡禮：茨廠街、中央市場與獨立廣場</h3>
-            </div>
-          </div>
-          <span class="text-xs bg-white/15 px-3 py-1 rounded-full font-medium">
-            <i class="fa-solid fa-person-walking mr-1 text-amber-300"></i>全區步行順遊
-          </span>
-        </div>
-
-        <div class="p-5 sm:p-7 space-y-5">
-          <!-- Stop 1 -->
-          <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
-            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-900 text-xs font-bold">09:30 – 12:30 上午</span>
-                <h4 class="font-bold text-base sm:text-lg text-stone-900">茨廠街市場 Petaling Street ＆ 鬼仔巷</h4>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Petaling+Street+Market+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
-                <i class="fa-solid fa-map-location-dot"></i> 開啟 Google Maps
-              </a>
-            </div>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              走進充滿懷舊南洋氣息的唐人街巷弄，欣賞壁畫與老建築。上午時段小吃攤全開，最適合用一頓豐盛的傳統早午餐開啟文化巡禮。
-            </p>
-            <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-3.5 text-xs sm:text-sm text-stone-700 flex flex-wrap gap-x-4 gap-y-1.5">
-              <span class="font-bold text-amber-900"><i class="fa-solid fa-utensils mr-1.5 text-goldAccent"></i>老街美食：</span>
-              <span>南洋蔬果羅惹 (Rojak)</span>
-              <span>•</span>
-              <span>彈牙牛肉丸粉</span>
-              <span>•</span>
-              <span>滑嫩海南雞飯</span>
-              <span>•</span>
-              <span>復古茶室咖椰吐司＋半熟蛋</span>
-            </div>
-          </div>
-
-          <!-- Stop 2 -->
-          <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
-            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-stone-100 text-stone-700 text-xs font-bold">13:00 – 15:30 午後</span>
-                <h4 class="font-bold text-base sm:text-lg text-stone-900">中央市場 Central Market ＆  Kasturi Walk</h4>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Central+Market+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
-                <i class="fa-solid fa-map-location-dot"></i> 開啟 Google Maps
-              </a>
-            </div>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              從茨廠街步行約 3 分鐘即達。室內冷氣充足，正好避開午後炎熱或陣雨，匯集馬來西亞傳統手工藝品、精美 <strong class="text-stone-800">Batik 蠟染布藝</strong>、木雕與文創伴手禮。
-            </p>
-          </div>
-
-          <!-- Stop 3 -->
-          <div class="relative pl-6 border-l-2 border-amber-300 space-y-2">
-            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-goldAccent border-2 border-white"></div>
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">16:00 – 20:00 傍晚至晚餐</span>
-                <h4 class="font-bold text-base sm:text-lg text-stone-900">獨立廣場 Merdeka Square ＆ 晚餐肉骨茶</h4>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Merdeka+Square+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
-                <i class="fa-solid fa-map-location-dot"></i> 開啟 Google Maps
-              </a>
-            </div>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              沿河岸往北漫步至獨立廣場，欣賞蘇丹阿都沙末大廈的摩爾式圓頂與寬闊草坪，傍晚光線最適合拍建築大片。晚餐推薦品嚐藥材香濃郁的 <strong class="text-stone-800">道地肉骨茶</strong> 或焦香十足的 <strong class="text-stone-800">瓦煲雞飯</strong>。
-            </p>
-          </div>
-        </div>
-      </article>
-
-      <!-- DAY 3 -->
-      <article id="day-3" class="day-card bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden transition-all">
-        <div class="bg-emeraldLuxury text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-3">
-          <div class="flex items-center gap-3">
-            <span class="px-3 py-1 rounded-xl bg-amber-500 text-emerald-950 font-black text-sm">DAY 3</span>
-            <div>
-              <p class="text-xs text-amber-300 font-semibold">2026/4/6 (一) ・ 經典地標連線</p>
-              <h3 class="text-lg sm:text-xl font-bold">黑風洞彩虹階梯、吉隆坡塔與雙峰塔百萬夜景</h3>
-            </div>
-          </div>
-          <span class="text-xs bg-white/15 px-3 py-1 rounded-full font-medium">
-            <i class="fa-solid fa-camera mr-1 text-amber-300"></i>必拍地標全制霸
-          </span>
-        </div>
-
-        <div class="p-5 sm:p-7 space-y-5">
-          <!-- Stop 1 -->
-          <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
-            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-900 text-xs font-bold">08:30 – 12:00 早上</span>
-                <h4 class="font-bold text-base sm:text-lg text-stone-900">黑風洞 Batu Caves</h4>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Batu+Caves+Selangor" target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
-                <i class="fa-solid fa-map-location-dot"></i> 開啟 Google Maps
-              </a>
-            </div>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              趁早晨氣溫較涼爽時出發，仰望巨型金色神像並挑戰 272 級彩虹階梯進入天然石灰岩洞窟。中午可在周邊印度餐廳享用正宗 <strong class="text-stone-800">椰漿飯 (Nasi Lemak)</strong> 或現甩 <strong class="text-stone-800">印度煎餅 (Roti Canai)</strong>。
-            </p>
-            <div class="bg-rose-50 border border-rose-200/80 rounded-2xl p-3 text-xs text-rose-900 flex items-start gap-2">
-              <i class="fa-solid fa-triangle-exclamation text-rose-600 mt-0.5"></i>
-              <span><strong>貼心提醒：</strong>階梯沿途有許多野生獼猴，請勿手提塑膠袋或外露食物飲料，避免被搶食；進入主洞需注意服裝端莊（過膝下著）。</span>
-            </div>
-          </div>
-
-          <!-- Stop 2 -->
-          <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
-            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-stone-100 text-stone-700 text-xs font-bold">14:30 – 17:00 下午</span>
-                <h4 class="font-bold text-base sm:text-lg text-stone-900">吉隆坡塔 KL Tower (Menara Kuala Lumpur)</h4>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Menara+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
-                <i class="fa-solid fa-map-location-dot"></i> 開啟 Google Maps
-              </a>
-            </div>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              返回市區登上咖啡山上的吉隆坡塔，這裡是少數能將「雙峰塔全貌」一起拍進市區天際線的絕佳制高點，觀景台視野無死角。
-            </p>
-          </div>
-
-          <!-- Stop 3 -->
-          <div class="relative pl-6 border-l-2 border-amber-300 space-y-2">
-            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-goldAccent border-2 border-white"></div>
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">18:00 – 21:30 傍晚＆夜景</span>
-                <h4 class="font-bold text-base sm:text-lg text-stone-900">吉隆坡國油雙峰塔 Petronas Twin Towers ＆ Suria KLCC</h4>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Petronas+Twin+Towers+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
-                <i class="fa-solid fa-map-location-dot"></i> 開啟 Google Maps
-              </a>
-            </div>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              步行或短程車程轉往雙峰塔！先在底層的 <strong class="text-stone-800">陽光廣場 (Suria KLCC)</strong> 享用晚餐、吹冷氣逛街，天黑後前往 KLCC 公園水舞廣場仰拍雙塔璀璨銀光夜景。
-            </p>
-          </div>
-        </div>
-      </article>
-
-      <!-- DAY 4 -->
-      <article id="day-4" class="day-card bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden transition-all">
-        <div class="bg-emeraldLuxury text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-3">
-          <div class="flex items-center gap-3">
-            <span class="px-3 py-1 rounded-xl bg-amber-500 text-emerald-950 font-black text-sm">DAY 4</span>
-            <div>
-              <p class="text-xs text-amber-300 font-semibold">2026/4/7 (二) ・ 近郊山城一日遊</p>
-              <h3 class="text-lg sm:text-xl font-bold">雲頂高原 Genting Highlands 避暑與高空纜車</h3>
-            </div>
-          </div>
-          <span class="text-xs bg-white/15 px-3 py-1 rounded-full font-medium">
-            <i class="fa-solid fa-mountain-sun mr-1 text-amber-300"></i>車程約 1 小時
-          </span>
-        </div>
-
-        <div class="p-5 sm:p-7 space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div class="flex items-center gap-2">
-              <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-900 text-xs font-bold">09:00 – 19:00 全日行程</span>
-              <h4 class="font-bold text-base sm:text-lg text-stone-900">雲頂高原綜合度假區 ＆ 雲天纜車 Awana SkyWay</h4>
-            </div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Genting+Highlands+Pahang" target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
-              <i class="fa-solid fa-map-location-dot"></i> 開啟 Google Maps
-            </a>
-          </div>
-          <p class="text-sm text-stone-600 leading-relaxed">
-            離開平地熱浪，往東北山區前往海拔約 1,800 公尺的雲頂高原！建議搭車至半山腰轉乘 <strong class="text-stone-800">雲天纜車</strong> 穿越雲霧與熱帶雨林直達山頂。山上氣溫僅約 16–22°C，非常涼爽舒適，集結主題樂園、大型室內商場、美食街與娛樂設施，雨天或晴天都好玩。
-          </p>
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
-            <div class="bg-stone-50 border border-stone-200/80 rounded-2xl p-3.5 text-xs sm:text-sm text-stone-700">
-              <p class="font-bold text-emeraldLuxury mb-1"><i class="fa-solid fa-cable-car mr-1.5 text-goldAccent"></i>順遊亮點</p>
-              <p>搭纜車中途可免費停靠「清水岩廟」賞山谷雲海，山頂有 SkyAvenue 商場與名牌折扣城 (Genting Highlands Premium Outlets)。</p>
-            </div>
-            <div class="bg-amber-50/70 border border-amber-200/80 rounded-2xl p-3.5 text-xs sm:text-sm text-stone-700">
-              <p class="font-bold text-amber-900 mb-1"><i class="fa-solid fa-shirt mr-1.5 text-goldAccent"></i>穿衣與交通建議</p>
-              <p>山上風大偏涼，務必攜帶薄外套；可從 KL Sentral 搭客運巴士直達，或用 Grab 叫車上山。</p>
-            </div>
-          </div>
-        </div>
-      </article>
-
-      <!-- DAY 5 -->
-      <article id="day-5" class="day-card bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden transition-all">
-        <div class="bg-emeraldLuxury text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-3">
-          <div class="flex items-center gap-3">
-            <span class="px-3 py-1 rounded-xl bg-amber-500 text-emerald-950 font-black text-sm">DAY 5</span>
-            <div>
-              <p class="text-xs text-amber-300 font-semibold">2026/4/8 (三) ・ 世界遺產古城一日遊</p>
-              <h3 class="text-lg sm:text-xl font-bold">馬六甲 Melaka 歷史街區、娘惹文化與河畔漫步</h3>
-            </div>
-          </div>
-          <span class="text-xs bg-white/15 px-3 py-1 rounded-full font-medium">
-            <i class="fa-solid fa-landmark mr-1 text-amber-300"></i>車程約 2 小時
-          </span>
-        </div>
-
-        <div class="p-5 sm:p-7 space-y-4">
-          <div class="flex flex-wrap items-center justify-between gap-2">
-            <div class="flex items-center gap-2">
-              <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-900 text-xs font-bold">08:30 – 20:30 跨城一日遊</span>
-              <h4 class="font-bold text-base sm:text-lg text-stone-900">荷蘭紅屋廣場、雞場街 Jonker Street ＆ 馬六甲河畔</h4>
-            </div>
-            <a href="https://www.google.com/maps/search/?api=1&query=Dutch+Square+Melaka" target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
-              <i class="fa-solid fa-map-location-dot"></i> 開啟 Google Maps
-            </a>
-          </div>
-          <p class="text-sm text-stone-600 leading-relaxed">
-            往南前往海峽歷史名城 <strong class="text-stone-800">馬六甲</strong>，體驗融合葡萄牙、荷蘭、英國與華人娘惹文化的獨特風貌。上午造訪地標荷蘭紅屋、聖保羅山與聖地牙哥古城門，中午鑽進雞場街吃道地小吃，下午沿著彩繪壁畫林立的馬六甲河畔散步吹風或搭乘遊船，傍晚搭車返回吉隆坡。
-          </p>
-          <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-3.5 text-xs sm:text-sm text-stone-700 flex flex-wrap gap-x-4 gap-y-1.5">
-            <span class="font-bold text-amber-900"><i class="fa-solid fa-utensils mr-1.5 text-goldAccent"></i>馬六甲必吃：</span>
-            <span>粒粒海南雞飯</span>
-            <span>•</span>
-            <span>酸辣娘惹叻沙 (Nyonya Laksa)</span>
-            <span>•</span>
-            <span>椰糖煎蕊冰 (Cendol)</span>
-            <span>•</span>
-            <span>娘惹晶露與黃梨酥</span>
-          </div>
-        </div>
-      </article>
-
-      <!-- DAY 6 -->
-      <article id="day-6" class="day-card bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden transition-all">
-        <div class="bg-emeraldLuxury text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-3">
-          <div class="flex items-center gap-3">
-            <span class="px-3 py-1 rounded-xl bg-amber-500 text-emerald-950 font-black text-sm">DAY 6</span>
-            <div>
-              <p class="text-xs text-amber-300 font-semibold">2026/4/9 (四) ・ 新城建築＋商圈血拼</p>
-              <h3 class="text-lg sm:text-xl font-bold">布特拉再也湖景建築與柏威年廣場精品購物日</h3>
-            </div>
-          </div>
-          <span class="text-xs bg-white/15 px-3 py-1 rounded-full font-medium">
-            <i class="fa-solid fa-bag-shopping mr-1 text-amber-300"></i>美照＋伴手禮採買
-          </span>
-        </div>
-
-        <div class="p-5 sm:p-7 space-y-5">
-          <!-- Stop 1 -->
-          <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
-            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-900 text-xs font-bold">09:30 – 13:00 上午</span>
-                <h4 class="font-bold text-base sm:text-lg text-stone-900">布特拉再也 Putrajaya ＆ 粉紅清真寺</h4>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Putra+Mosque+Putrajaya" target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
-                <i class="fa-solid fa-map-location-dot"></i> 開啟 Google Maps
-              </a>
-            </div>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              前往馬來西亞行政中心布特拉再也，街道寬闊整潔、湖光水色優美。必訪矗立在布城湖畔的 <strong class="text-stone-800">粉紅清真寺 (Putra Mosque)</strong> 與首相署，玫瑰花崗岩穹頂在陽光下極為夢幻，節奏悠閒好拍。
-            </p>
-          </div>
-
-          <!-- Stop 2 -->
-          <div class="relative pl-6 border-l-2 border-amber-300 space-y-2">
-            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-goldAccent border-2 border-white"></div>
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">14:30 – 21:30 下午至晚間</span>
-                <h4 class="font-bold text-base sm:text-lg text-stone-900">柏威年廣場 Pavilion Kuala Lumpur ＆ 武吉免登商圈</h4>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Pavilion+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
-                <i class="fa-solid fa-map-location-dot"></i> 開啟 Google Maps
-              </a>
-            </div>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              下午返回飯店附近的精華商圈 <strong class="text-stone-800">柏威年廣場</strong>，吹冷氣躲避午後陣雨！這裡匯聚國際精品、東南亞設計師品牌（如 Vincci、Padini）、美妝與大型超市，可一次買齊白咖啡、肉骨茶包、Beryl's 巧克力等伴手禮，晚餐也在商場內輕鬆享用。
-            </p>
-          </div>
-        </div>
-      </article>
-
-      <!-- DAY 7 -->
-      <article id="day-7" class="day-card bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden transition-all">
-        <div class="bg-emeraldLuxury text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-3">
-          <div class="flex items-center gap-3">
-            <span class="px-3 py-1 rounded-xl bg-amber-500 text-emerald-950 font-black text-sm">DAY 7</span>
-            <div>
-              <p class="text-xs text-amber-300 font-semibold">2026/4/10 (五) ・ 返台日</p>
-              <h3 class="text-lg sm:text-xl font-bold">悠閒早午餐、最後採買與前往機場返台</h3>
-            </div>
-          </div>
-          <span class="text-xs bg-white/15 px-3 py-1 rounded-full font-medium">
-            <i class="fa-solid fa-plane-departure mr-1 text-amber-300"></i>17:20 KUL 起飛
-          </span>
-        </div>
-
-        <div class="p-5 sm:p-7 space-y-5">
-          <!-- Stop 1 -->
-          <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
-            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-900 text-xs font-bold">09:30 – 12:30 上午至中午</span>
-                <h4 class="font-bold text-base sm:text-lg text-stone-900">飯店周邊道地早午餐 ＆ 退房整理</h4>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Urban+Suites+%40+Swiss+Garden+Residence+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
-                <i class="fa-solid fa-map-location-dot"></i> 開啟 Google Maps
-              </a>
-            </div>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              最後一天不排遠程趕場，睡到自然醒後在飯店周邊享用一頓道地早餐或早午餐（滑蛋河、海南雞飯、肉骨茶或精品咖啡），回房確認護照、退稅單與戰利品打包妥當後辦理退房。
-            </p>
-          </div>
-
-          <!-- Stop 2 -->
-          <div class="relative pl-6 border-l-2 border-amber-300 space-y-2">
-            <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-goldAccent border-2 border-white"></div>
-            <div class="flex flex-wrap items-center justify-between gap-2">
-              <div class="flex items-center gap-2">
-                <span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">13:30 – 17:20 下午出發</span>
-                <h4 class="font-bold text-base sm:text-lg text-stone-900">出發前往吉隆坡國際機場 (KLIA) ➔ 22:15 抵達台北</h4>
-              </div>
-              <a href="https://www.google.com/maps/search/?api=1&query=Kuala+Lumpur+International+Airport" target="_blank" rel="noopener noreferrer"
-                 class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
-                <i class="fa-solid fa-map-location-dot"></i> 開啟 Google Maps
-              </a>
-            </div>
-            <p class="text-sm text-stone-600 leading-relaxed">
-              吉隆坡市區前往 KLIA 機場車程約 50–70 分鐘，加上辦理託運、出境與前往登機門（部分登機門需搭接駁車），<strong class="text-stone-800">最晚 13:30–14:00 務必出發</strong>，預留充裕時間輕鬆逛免稅店、平安返台！
-            </p>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <!-- PRACTICAL TRAVEL TIPS SECTION -->
-    <section aria-labelledby="tips-heading" class="space-y-4">
-      <div class="flex items-center gap-2.5">
-        <span class="w-8 h-8 rounded-xl bg-emeraldLuxury text-amber-300 flex items-center justify-center text-sm">
-          <i class="fa-solid fa-lightbulb"></i>
-        </span>
-        <h2 id="tips-heading" class="text-xl sm:text-2xl font-extrabold text-stone-900">四月吉隆坡實用旅遊錦囊</h2>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
-        <!-- Tip 1: Weather -->
-        <div class="bg-white rounded-3xl p-5 border border-stone-200/90 shadow-sm space-y-2.5">
-          <div class="w-10 h-10 rounded-2xl bg-amber-100 text-goldAccent flex items-center justify-center text-lg">
-            <i class="fa-solid fa-cloud-sun-rain"></i>
-          </div>
-          <h3 class="font-bold text-base text-stone-900">4 月天氣與穿搭防雨</h3>
-          <p class="text-sm text-stone-600 leading-relaxed">
-            正值季風轉換期，白天氣溫高（約 32–34°C）且紫外線強，午後常有 1–2 小時的短暫陣雨。建議穿透氣夏裝，隨身攜帶<strong class="text-stone-800">晴雨兩用摺疊傘、防曬乳</strong>與一件薄外套（商場冷氣與雲頂高原較涼）。
-          </p>
-        </div>
-
-        <!-- Tip 2: Food & Spice -->
-        <div class="bg-white rounded-3xl p-5 border border-stone-200/90 shadow-sm space-y-2.5">
-          <div class="w-10 h-10 rounded-2xl bg-emerald-100 text-emeraldLuxury flex items-center justify-center text-lg">
-            <i class="fa-solid fa-pepper-hot"></i>
-          </div>
-          <h3 class="font-bold text-base text-stone-900">點餐辣度與茶室文化</h3>
-          <p class="text-sm text-stone-600 leading-relaxed">
-            馬來料理與椰漿飯常搭配香氣濃烈的<strong class="text-stone-800">參巴辣椒醬 (Sambal)</strong>，不吃辣或怕太辣可在點餐時請店家少辣或醬料分開。在傳統茶餐室用餐時，店家通常會詢問要喝什麼飲料（如拉茶 Teh Tarik、白咖啡），點一杯飲料搭配是當地常見習慣。
-          </p>
-        </div>
-
-        <!-- Tip 3: Transport -->
-        <div class="bg-white rounded-3xl p-5 border border-stone-200/90 shadow-sm space-y-2.5">
-          <div class="w-10 h-10 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center text-lg">
-            <i class="fa-solid fa-taxi"></i>
-          </div>
-          <h3 class="font-bold text-base text-stone-900">Grab 叫車與機場快線</h3>
-          <p class="text-sm text-stone-600 leading-relaxed">
-            市區移動強烈建議出發前下載並綁定好 <strong class="text-stone-800">Grab App</strong>，價格透明又免去轉乘日曬；往返機場若想避開上下班尖峰塞車，可搭乘 <strong class="text-stone-800">KLIA Ekspres 機場快線</strong>（28 分鐘直達 KL Sentral）再轉乘 Grab。
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- INTERACTIVE PACKING & TRAVEL CHECKLIST (LOCALSTORAGE) -->
-    <section id="checklist-section" class="bg-white rounded-3xl p-5 sm:p-7 border border-stone-200/90 shadow-sm space-y-5">
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-stone-100 pb-4">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-goldAccent">Interactive Checklist</span>
-          <h2 class="text-xl sm:text-2xl font-extrabold text-stone-900 mt-0.5">行前準備與隨身檢查清單</h2>
-          <p class="text-xs sm:text-sm text-stone-500 mt-1">勾選狀態會自動儲存在你的手機或電腦瀏覽器中，旅途中隨時可開啟核對。</p>
-        </div>
-
-        <div class="flex items-center gap-3 self-start sm:self-center">
-          <div class="text-right">
-            <span id="checklist-count" class="text-sm font-extrabold text-emeraldLuxury">0 / 12 已完成</span>
-            <div class="w-32 h-2 bg-stone-100 rounded-full overflow-hidden mt-1">
-              <div id="checklist-bar" class="h-full bg-goldAccent transition-all duration-300" style="width: 0%"></div>
-            </div>
-          </div>
-          <button onclick="resetChecklist()" class="no-print px-3 py-2 rounded-xl border border-stone-200 hover:bg-stone-100 text-xs font-semibold text-stone-600 transition" title="重設所有勾選">
-            <i class="fa-solid fa-rotate-left"></i> 重設
+        <div id="day-tabs" class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="行程天數篩選">
+          <button data-filter="all" class="filter-btn active shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-emeraldLuxury text-white shadow-sm transition">
+            全部 7 天
+          </button>
+          <button data-filter="day-1" class="filter-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">
+            Day 1 (4/4)
+          </button>
+          <button data-filter="day-2" class="filter-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">
+            Day 2 (4/5)
+          </button>
+          <button data-filter="day-3" class="filter-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">
+            Day 3 (4/6)
+          </button>
+          <button data-filter="day-4" class="filter-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">
+            Day 4 (4/7)
+          </button>
+          <button data-filter="day-5" class="filter-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">
+            Day 5 (4/8)
+          </button>
+          <button data-filter="day-6" class="filter-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">
+            Day 6 (4/9)
+          </button>
+          <button data-filter="day-7" class="filter-btn shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-stone-100 text-stone-700 hover:bg-stone-200 transition">
+            Day 7 (4/10)
           </button>
         </div>
       </div>
 
-      <!-- Checklist Grid -->
-      <div id="checklist-items" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
-        <!-- Populated by JavaScript with localStorage persistence -->
-      </div>
+      <!-- Daily Cards Stack -->
+      <div id="itinerary-container" class="space-y-6">
 
-      <!-- Add Custom Item Form -->
-      <form id="add-item-form" class="no-print flex gap-2 pt-2">
-        <input type="text" id="new-item-input" placeholder="新增自訂必帶物品或待辦（例如：轉換插頭、腸胃藥）..."
-               class="flex-1 px-4 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-emeraldLuxury/30 focus:border-emeraldLuxury text-sm" />
-        <button type="submit" class="px-4 py-2.5 rounded-xl bg-emeraldLuxury hover:bg-emeraldDeep text-white font-bold text-sm transition shrink-0">
-          <i class="fa-solid fa-plus mr-1"></i>新增
-        </button>
-      </form>
-    </section>
+        <!-- DAY 1 -->
+        <article id="day-1" class="day-card bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden transition-all">
+          <div class="bg-emeraldLuxury text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <span class="px-3 py-1 rounded-xl bg-amber-500 text-emerald-950 font-black text-sm">DAY 1</span>
+              <div>
+                <p class="text-xs text-amber-300 font-semibold">2026/4/4 (六) ・ 抵達日</p>
+                <h3 class="text-lg sm:text-xl font-bold">抵達吉隆坡、入住安頓與武吉免登夜景散步</h3>
+              </div>
+            </div>
+            <span class="text-xs bg-white/15 px-3 py-1 rounded-full font-medium">
+              <i class="fa-solid fa-route mr-1 text-amber-300"></i>機場 ➔ 武吉免登
+            </span>
+          </div>
+
+          <div class="p-5 sm:p-7 space-y-5">
+            <!-- Stop 1 -->
+            <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-stone-100 text-stone-700 text-xs font-bold">16:10 – 18:30 傍晚</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">11:15 TPE ➔ 16:10 KUL 抵達 ＆ 入住飯店</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Urban+Suites+%40+Swiss+Garden+Residence+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                16:10 抵達吉隆坡國際機場（KLIA），辦理入境與領取行李後，可搭乘機場快線至 KL Sentral 轉乘或直接叫 Grab 前往 <strong class="text-stone-800">Urban Suites @ Swiss Garden Residence</strong> 辦理入住、放置行李並稍作休息。
+              </p>
+            </div>
+
+            <!-- Stop 2 -->
+            <div class="relative pl-6 border-l-2 border-amber-300 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-goldAccent border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">19:00 – 22:00 晚餐＆宵夜</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">亞羅街夜市 Jalan Alor ＆ 武吉免登夜景散步</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Jalan+Alor+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                從飯店步行即可輕鬆抵達吉隆坡最經典的大排檔美食街！大啖南洋夜市宵夜後，順道在燈火璀璨的 <strong class="text-stone-800">武吉免登 (Bukit Bintang)</strong> 街區散步感受都市夜生活。
+              </p>
+              <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-3.5 text-xs sm:text-sm text-stone-700 flex flex-wrap gap-x-3.5 gap-y-1.5">
+                <span class="font-bold text-amber-900"><i class="fa-solid fa-utensils mr-1.5 text-goldAccent"></i>順路美食亮點：</span>
+                <span>黃亞華炭烤雞翅</span>
+                <span>•</span>
+                <span>炭烤沙爹串</span>
+                <span>•</span>
+                <span>鐵板燒魔鬼魚</span>
+                <span>•</span>
+                <span>鑊氣炒粿條＆現剖椰子水</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- DAY 2 -->
+        <article id="day-2" class="day-card bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden transition-all">
+          <div class="bg-emeraldLuxury text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <span class="px-3 py-1 rounded-xl bg-amber-500 text-emerald-950 font-black text-sm">DAY 2</span>
+              <div>
+                <p class="text-xs text-amber-300 font-semibold">2026/4/5 (日) ・ 老城文化步行線</p>
+                <h3 class="text-lg sm:text-xl font-bold">茨廠街、鬼仔巷壁畫、中央市場與獨立廣場</h3>
+              </div>
+            </div>
+            <span class="text-xs bg-white/15 px-3 py-1 rounded-full font-medium">
+              <i class="fa-solid fa-person-walking mr-1 text-amber-300"></i>舊城區順遊不繞路
+            </span>
+          </div>
+
+          <div class="p-5 sm:p-7 space-y-5">
+            <!-- Stop 1 -->
+            <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-900 text-xs font-bold">09:30 – 12:30 上午</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">茨廠街市場 Petaling Street ＆ 鬼仔巷壁畫</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Kwai+Chai+Hong+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                走訪百年唐人街巷弄，先到色彩生動的 <strong class="text-stone-800">鬼仔巷</strong> 拍南洋懷舊壁畫，接著鑽進復古茶室享用道地早餐，感受熱鬧市集氛圍。
+              </p>
+              <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-3.5 text-xs sm:text-sm text-stone-700 flex flex-wrap gap-x-3.5 gap-y-1.5">
+                <span class="font-bold text-amber-900"><i class="fa-solid fa-utensils mr-1.5 text-goldAccent"></i>老街必吃：</span>
+                <span>何九海南茶店咖椰吐司</span>
+                <span>•</span>
+                <span>半熟蛋＆海南茶</span>
+                <span>•</span>
+                <span>南洋蔬果羅惹</span>
+                <span>•</span>
+                <span>彈牙牛肉丸粉</span>
+              </div>
+            </div>
+
+            <!-- Stop 2 -->
+            <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-stone-100 text-stone-700 text-xs font-bold">13:00 – 15:30 午後</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">中央市場 Central Market 伴手禮採買</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Central+Market+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                步行 3 分鐘即達室內冷氣商場，完美避開午後炎熱或陣雨！聚集傳統手工藝品、<strong class="text-stone-800">Batik 蠟染服飾</strong>、錫器與南洋特色伴手禮。
+              </p>
+            </div>
+
+            <!-- Stop 3 -->
+            <div class="relative pl-6 border-l-2 border-amber-300 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-goldAccent border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">16:00 – 20:30 傍晚＆晚餐</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">獨立廣場 Merdeka Square ＆ 晚餐肉骨茶 / 瓦煲雞飯</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Merdeka+Square+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                沿生命之河河畔散步至獨立廣場，欣賞蘇丹阿都沙末大廈的摩爾式圓頂與殖民建築。晚餐品嚐藥膳湯頭濃郁的 <strong class="text-stone-800">道地肉骨茶</strong> 或炭火焦香的 <strong class="text-stone-800">瓦煲雞飯</strong>。
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- DAY 3 -->
+        <article id="day-3" class="day-card bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden transition-all">
+          <div class="bg-emeraldLuxury text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <span class="px-3 py-1 rounded-xl bg-amber-500 text-emerald-950 font-black text-sm">DAY 3</span>
+              <div>
+                <p class="text-xs text-amber-300 font-semibold">2026/4/6 (一) ・ 文青早午餐＋雙塔地標夜景</p>
+                <h3 class="text-lg sm:text-xl font-bold">文青咖啡館早午餐、吉隆坡塔與雙峰塔夜景</h3>
+              </div>
+            </div>
+            <span class="text-xs bg-white/15 px-3 py-1 rounded-full font-medium">
+              <i class="fa-solid fa-city mr-1 text-amber-300"></i>市區天際線巡禮
+            </span>
+          </div>
+
+          <div class="p-5 sm:p-7 space-y-5">
+            <!-- Stop 1 -->
+            <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-900 text-xs font-bold">10:00 – 13:30 上午至午餐</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">老街區文青咖啡館早午餐 ＆ REXKL 迷宮書店</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=REXKL+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                睡到自然醒後前往老街區隱身百年老宅的特色咖啡館享用早午餐，並走訪由舊戲院改造的文創地標 <strong class="text-stone-800">REXKL（BookXcess 迷宮書店）</strong> 拍照打卡。
+              </p>
+              <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-3.5 text-xs sm:text-sm text-stone-700 flex flex-wrap gap-x-3.5 gap-y-1.5">
+                <span class="font-bold text-amber-900"><i class="fa-solid fa-mug-hot mr-1.5 text-goldAccent"></i>順路亮點：</span>
+                <span>REXKL 幾何階梯書店</span>
+                <span>•</span>
+                <span>品泉茶室蛋塔</span>
+                <span>•</span>
+                <span>南洋手沖咖啡＆創意早午餐</span>
+              </div>
+            </div>
+
+            <!-- Stop 2 -->
+            <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-stone-100 text-stone-700 text-xs font-bold">14:30 – 17:30 下午</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">吉隆坡塔 KL Tower 高空觀景台</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Menara+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                搭車登上咖啡山上的吉隆坡塔，360 度俯瞰城市綠意與市中心天際線，是拍攝「雙峰塔全貌入鏡」的絕佳角度。
+              </p>
+            </div>
+
+            <!-- Stop 3 -->
+            <div class="relative pl-6 border-l-2 border-amber-300 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-goldAccent border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">18:00 – 21:30 傍晚＆夜景</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">雙峰塔 Petronas Twin Towers 夜景 ＆ Suria KLCC 商場</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Petronas+Twin+Towers+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                從吉隆坡塔下山約 10 分鐘車程即達雙峰塔！先在底層 <strong class="text-stone-800">Suria KLCC 陽光廣場</strong> 吹冷氣逛街與吃晚餐，夜幕降臨後到廣場與 KLCC 公園欣賞銀光閃耀的雙塔夜景。
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- DAY 4 -->
+        <article id="day-4" class="day-card bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden transition-all">
+          <div class="bg-emeraldLuxury text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <span class="px-3 py-1 rounded-xl bg-amber-500 text-emerald-950 font-black text-sm">DAY 4</span>
+              <div>
+                <p class="text-xs text-amber-300 font-semibold">2026/4/7 (二) ・ Klook 一日遊（NT$ 2,151 / 人）</p>
+                <h3 class="text-lg sm:text-xl font-bold">黑風洞 + 清水岩廟 + 雲頂高原（含纜車）一日遊</h3>
+              </div>
+            </div>
+            <a href="https://www.klook.com/zh-TW/activity/11822-genting-highlands-batu-caves-chin-swee-caves-temple-day-tour-kuala-lumpur/?spm=SearchResult.SearchResult_LIST&clickId=af2ddba347"
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 text-xs bg-amber-500 hover:bg-amber-400 text-emerald-950 px-3.5 py-1.5 rounded-full font-extrabold transition shadow-sm">
+              <i class="fa-solid fa-ticket"></i>
+              <span>查看 Klook 行程</span>
+            </a>
+          </div>
+
+          <div class="p-5 sm:p-7 space-y-5">
+            <!-- Stop 1 -->
+            <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-900 text-xs font-bold">上午第一站</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">黑風洞 Batu Caves（巨大金神像＆272 級彩虹階梯）</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Batu+Caves+Selangor" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                參加 Klook 專車一日遊免去轉車煩惱！早晨先造訪著名的印度教聖地 <strong class="text-stone-800">黑風洞</strong>，仰望 42.7 公尺高的金色室建陀神像，攀登色彩繽紛的 272 級彩虹階梯進入壯麗石灰岩溶洞。
+              </p>
+              <div class="bg-rose-50 border border-rose-200/80 rounded-2xl p-3 text-xs text-rose-900 flex items-start gap-2">
+                <i class="fa-solid fa-triangle-exclamation text-rose-600 mt-0.5"></i>
+                <span><strong>注意事項：</strong>階梯周邊有許多野生獼猴，切勿手提塑膠袋或食物；進入主洞需穿著過膝下著（現場亦可租借沙龍）。</span>
+              </div>
+            </div>
+
+            <!-- Stop 2 -->
+            <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-stone-100 text-stone-700 text-xs font-bold">中午至下午</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">雲天纜車 Awana SkyWay ＆ 清水岩廟 Chin Swee Caves Temple</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Chin+Swee+Caves+Temple+Genting+Highlands" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                接著前往山腰轉乘高空纜車直上雲端，俯瞰壯闊熱帶雨林山谷，並造訪依懸崖而建、雲霧繚繞的 <strong class="text-stone-800">清水岩廟</strong>，欣賞九層萬佛塔與山谷雲海奇景。
+              </p>
+            </div>
+
+            <!-- Stop 3 -->
+            <div class="relative pl-6 border-l-2 border-amber-300 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-goldAccent border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">下午山頂自由探索</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">雲頂高原度假世界 Genting Highlands（SkyAvenue 商場）</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Genting+Highlands+Pahang" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                抵達海拔約 1,800 公尺的避暑山城（氣溫約 16–22°C，建議備薄外套），可在 SkyAvenue 商場享用美食、逛街或體驗主題樂園設施，傍晚搭乘專車返回吉隆坡市區。
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- DAY 5 -->
+        <article id="day-5" class="day-card bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden transition-all">
+          <div class="bg-emeraldLuxury text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <span class="px-3 py-1 rounded-xl bg-amber-500 text-emerald-950 font-black text-sm">DAY 5</span>
+              <div>
+                <p class="text-xs text-amber-300 font-semibold">2026/4/8 (三) ・ Klook 一日遊（NT$ 1,642 / 人）</p>
+                <h3 class="text-lg sm:text-xl font-bold">馬六甲古城歷史與午餐一日遊</h3>
+              </div>
+            </div>
+            <a href="https://www.klook.com/zh-TW/activity/1301-full-day-historical-melaka-lunch-tour-kuala-lumpur/"
+               target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center gap-1.5 text-xs bg-amber-500 hover:bg-amber-400 text-emerald-950 px-3.5 py-1.5 rounded-full font-extrabold transition shadow-sm">
+              <i class="fa-solid fa-ticket"></i>
+              <span>查看 Klook 行程</span>
+            </a>
+          </div>
+
+          <div class="p-5 sm:p-7 space-y-5">
+            <!-- Stop 1 -->
+            <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-900 text-xs font-bold">上午至中午</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">荷蘭紅屋廣場、聖保羅山 ＆ 聖地牙哥古城門（含午餐）</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Dutch+Square+Melaka" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                跟著 Klook 一日遊專車往南前往世界文化遺產古城 <strong class="text-stone-800">馬六甲 (Melaka)</strong>，走訪醒目的荷蘭紅屋、基督堂、俯瞰馬六甲海峽的聖保羅教堂遺跡與古城門，中午享用行程內含的道地風味午餐。
+              </p>
+            </div>
+
+            <!-- Stop 2 -->
+            <div class="relative pl-6 border-l-2 border-amber-300 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-goldAccent border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">下午悠閒漫步</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">雞場街 Jonker Street ＆ 馬六甲河畔風情</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Jonker+Street+Melaka" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                午後漫步充滿娘惹古董店與伴手禮的 <strong class="text-stone-800">雞場街</strong>，並沿著壁畫林立的 <strong class="text-stone-800">馬六甲河畔</strong> 吹風散步，傍晚乘專車返回吉隆坡。
+              </p>
+              <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-3.5 text-xs sm:text-sm text-stone-700 flex flex-wrap gap-x-3.5 gap-y-1.5">
+                <span class="font-bold text-amber-900"><i class="fa-solid fa-utensils mr-1.5 text-goldAccent"></i>雞場街必嚐甜點小吃：</span>
+                <span>椰糖煎蕊冰 (Cendol)</span>
+                <span>•</span>
+                <span>娘惹糕與現烤黃梨酥</span>
+                <span>•</span>
+                <span>馬六甲白咖啡</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- DAY 6 -->
+        <article id="day-6" class="day-card bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden transition-all">
+          <div class="bg-emeraldLuxury text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <span class="px-3 py-1 rounded-xl bg-amber-500 text-emerald-950 font-black text-sm">DAY 6</span>
+              <div>
+                <p class="text-xs text-amber-300 font-semibold">2026/4/9 (四) ・ 粉紅清真寺＋武吉免登血拼</p>
+                <h3 class="text-lg sm:text-xl font-bold">布特拉再也粉紅清真寺與柏威年廣場購物美食</h3>
+              </div>
+            </div>
+            <span class="text-xs bg-white/15 px-3 py-1 rounded-full font-medium">
+              <i class="fa-solid fa-bag-shopping mr-1 text-amber-300"></i>美照＋伴手禮採買日
+            </span>
+          </div>
+
+          <div class="p-5 sm:p-7 space-y-5">
+            <!-- Stop 1 -->
+            <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-900 text-xs font-bold">09:30 – 13:00 上午</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">布特拉再也 Putrajaya 粉紅清真寺 ＆ 湖景大道</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Putra+Mosque+Putrajaya" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                搭車前往馬來西亞行政中心布特拉再也，欣賞矗立於布城湖畔的夢幻 <strong class="text-stone-800">粉紅清真寺 (Putra Mosque)</strong> 與綠頂首相署，湖畔視野開闊好拍（入內參觀可免費借用粉紅長袍）。
+              </p>
+            </div>
+
+            <!-- Stop 2 -->
+            <div class="relative pl-6 border-l-2 border-amber-300 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-goldAccent border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">14:30 – 21:30 下午至晚間</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">武吉免登柏威年廣場 Pavilion KL 購物血拼與美食</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Pavilion+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                下午返回飯店所在的武吉免登核心商圈 <strong class="text-stone-800">柏威年廣場 (Pavilion KL)</strong> 吹冷氣血拼！商場品牌齊全且地下層美食與超市林立，一次購足白咖啡、Beryl's 巧克力、肉骨茶包與時尚單品。
+              </p>
+              <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-3.5 text-xs sm:text-sm text-stone-700 flex flex-wrap gap-x-3.5 gap-y-1.5">
+                <span class="font-bold text-amber-900"><i class="fa-solid fa-gift mr-1.5 text-goldAccent"></i>必買推薦：</span>
+                <span>Beryl's 提拉米蘇巧克力</span>
+                <span>•</span>
+                <span>舊街場 / 澤合白咖啡</span>
+                <span>•</span>
+                <span>A1 肉骨茶香料包</span>
+                <span>•</span>
+                <span>Vincci 平價鞋包</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- DAY 7 -->
+        <article id="day-7" class="day-card bg-white rounded-3xl border border-stone-200/90 shadow-sm overflow-hidden transition-all">
+          <div class="bg-emeraldLuxury text-white px-5 sm:px-7 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex items-center gap-3">
+              <span class="px-3 py-1 rounded-xl bg-amber-500 text-emerald-950 font-black text-sm">DAY 7</span>
+              <div>
+                <p class="text-xs text-amber-300 font-semibold">2026/4/10 (五) ・ 返台日</p>
+                <h3 class="text-lg sm:text-xl font-bold">飯店周邊悠閒早午餐、最後採買與機場返台</h3>
+              </div>
+            </div>
+            <span class="text-xs bg-white/15 px-3 py-1 rounded-full font-medium">
+              <i class="fa-solid fa-plane-departure mr-1 text-amber-300"></i>17:20 KUL ➔ 22:15 TPE
+            </span>
+          </div>
+
+          <div class="p-5 sm:p-7 space-y-5">
+            <!-- Stop 1 -->
+            <div class="relative pl-6 border-l-2 border-emerald-200 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-emeraldLuxury border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emerald-900 text-xs font-bold">09:30 – 12:30 上午至中午</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">飯店周邊悠閒早午餐 ＆ 最後伴手禮補貨</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Urban+Suites+%40+Swiss+Garden+Residence+Kuala+Lumpur" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                最後一天不排遠程趕場，睡飽後在飯店周邊享用一頓悠閒早午餐（滑蛋河、海南雞飯或南洋咖啡），順道到附近超市或商圈補齊最後伴手禮，回房確認護照與戰利品打包後辦理退房。
+              </p>
+            </div>
+
+            <!-- Stop 2 -->
+            <div class="relative pl-6 border-l-2 border-amber-300 space-y-2">
+              <div class="absolute -left-[9px] top-1 w-4 h-4 rounded-full bg-goldAccent border-2 border-white"></div>
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-0.5 rounded-lg bg-amber-100 text-amber-900 text-xs font-bold">13:30 – 14:00 出發往機場</span>
+                  <h4 class="font-bold text-base sm:text-lg text-stone-900">前往吉隆坡國際機場 (KLIA) ➔ 17:20 KUL 返抵 22:15 TPE</h4>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=Kuala+Lumpur+International+Airport" target="_blank" rel="noopener noreferrer"
+                   class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emeraldLuxury text-xs font-bold transition">
+                  <i class="fa-solid fa-map-location-dot"></i> Google Maps 導航
+                </a>
+              </div>
+              <p class="text-sm text-stone-600 leading-relaxed">
+                市區往 KLIA 車程約 50–70 分鐘，加上行李託運、退稅與前往登機門（部分登機門需搭接駁電車），<strong class="text-stone-800">13:30–14:00 準時出發</strong> 最從容，預留充裕時間逛免稅店、搭乘 17:20 班機平安返台！
+              </p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 2: 💰 費用總覽 (BUDGET & EXPENSE CALCULATOR)                      -->
+    <!-- ===================================================================== -->
+    <div id="panel-budget" role="tabpanel" aria-labelledby="tab-btn-budget" class="tab-panel hidden space-y-6">
+
+      <!-- Fixed Trip Budget Card -->
+      <section class="bg-white rounded-3xl p-5 sm:p-7 border border-stone-200/90 shadow-sm space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-stone-100 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-goldAccent">Fixed Trip Expenses</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-stone-900 mt-0.5">每人固定旅遊費用總覽</h2>
+            <p class="text-xs sm:text-sm text-stone-500 mt-1">包含來回機票、6 晚住宿及兩大 Klook 專車一日遊行程費用。</p>
+          </div>
+
+          <!-- Traveler Count Selector (1 to 4 Pax) -->
+          <div class="flex items-center gap-1.5 bg-stone-100 p-1.5 rounded-2xl self-start sm:self-center">
+            <span class="text-xs font-bold text-stone-600 pl-2 pr-1">人數計算：</span>
+            <button type="button" data-pax="1" class="pax-btn active px-3 py-1.5 rounded-xl text-xs font-bold bg-emeraldLuxury text-white shadow-sm transition">1 人</button>
+            <button type="button" data-pax="2" class="pax-btn px-3 py-1.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-white transition">2 人</button>
+            <button type="button" data-pax="3" class="pax-btn px-3 py-1.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-white transition">3 人</button>
+            <button type="button" data-pax="4" class="pax-btn px-3 py-1.5 rounded-xl text-xs font-bold text-stone-700 hover:bg-white transition">4 人</button>
+          </div>
+        </div>
+
+        <!-- Cost Breakdown Table -->
+        <div class="overflow-x-auto">
+          <table class="w-full text-left border-collapse">
+            <thead>
+              <tr class="border-b border-stone-200 text-xs uppercase tracking-wider text-stone-500">
+                <th class="py-3 px-3 font-bold">費用項目</th>
+                <th class="py-3 px-3 font-bold">計算明細 / 行程連結</th>
+                <th class="py-3 px-3 font-bold text-right">單人費用</th>
+                <th class="py-3 px-3 font-bold text-right"><span id="pax-col-header">1 人</span>小計</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-stone-100 text-sm">
+              <tr class="hover:bg-stone-50/70 transition">
+                <td class="py-3.5 px-3 font-bold text-stone-900 whitespace-nowrap">
+                  <i class="fa-solid fa-plane text-emeraldLuxury mr-2"></i>來回機票
+                </td>
+                <td class="py-3.5 px-3 text-stone-600 text-xs sm:text-sm">
+                  TPE ↔ KUL（4/4 11:15 去程 / 4/10 17:20 回程）
+                </td>
+                <td class="py-3.5 px-3 text-right font-semibold text-stone-700 whitespace-nowrap">NT$ 12,402</td>
+                <td class="py-3.5 px-3 text-right font-bold text-stone-900 whitespace-nowrap cost-cell" data-unit="12402">NT$ 12,402</td>
+              </tr>
+
+              <tr class="hover:bg-stone-50/70 transition">
+                <td class="py-3.5 px-3 font-bold text-stone-900 whitespace-nowrap">
+                  <i class="fa-solid fa-bed text-emeraldLuxury mr-2"></i>飯店住宿 (6 晚)
+                </td>
+                <td class="py-3.5 px-3 text-stone-600 text-xs sm:text-sm">
+                  Urban Suites @ Swiss Garden Residence（每人每晚 NT$ 1,200 × 6 晚）
+                </td>
+                <td class="py-3.5 px-3 text-right font-semibold text-stone-700 whitespace-nowrap">NT$ 7,200</td>
+                <td class="py-3.5 px-3 text-right font-bold text-stone-900 whitespace-nowrap cost-cell" data-unit="7200">NT$ 7,200</td>
+              </tr>
+
+              <tr class="hover:bg-stone-50/70 transition">
+                <td class="py-3.5 px-3 font-bold text-stone-900 whitespace-nowrap">
+                  <i class="fa-solid fa-cable-car text-goldAccent mr-2"></i>雲頂＋黑風洞一日遊
+                </td>
+                <td class="py-3.5 px-3 text-stone-600 text-xs sm:text-sm">
+                  Day 4 Klook 行程（黑風洞＋清水岩廟＋雲頂高原含纜車）
+                  <a href="https://www.klook.com/zh-TW/activity/11822-genting-highlands-batu-caves-chin-swee-caves-temple-day-tour-kuala-lumpur/?spm=SearchResult.SearchResult_LIST&clickId=af2ddba347"
+                     target="_blank" rel="noopener noreferrer"
+                     class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-xs ml-1.5 transition">
+                    <span>Klook 連結</span><i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                  </a>
+                </td>
+                <td class="py-3.5 px-3 text-right font-semibold text-stone-700 whitespace-nowrap">NT$ 2,151</td>
+                <td class="py-3.5 px-3 text-right font-bold text-stone-900 whitespace-nowrap cost-cell" data-unit="2151">NT$ 2,151</td>
+              </tr>
+
+              <tr class="hover:bg-stone-50/70 transition">
+                <td class="py-3.5 px-3 font-bold text-stone-900 whitespace-nowrap">
+                  <i class="fa-solid fa-landmark text-goldAccent mr-2"></i>馬六甲古城一日遊
+                </td>
+                <td class="py-3.5 px-3 text-stone-600 text-xs sm:text-sm">
+                  Day 5 Klook 行程（馬六甲古城歷史與午餐一日遊）
+                  <a href="https://www.klook.com/zh-TW/activity/1301-full-day-historical-melaka-lunch-tour-kuala-lumpur/"
+                     target="_blank" rel="noopener noreferrer"
+                     class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold text-xs ml-1.5 transition">
+                    <span>Klook 連結</span><i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                  </a>
+                </td>
+                <td class="py-3.5 px-3 text-right font-semibold text-stone-700 whitespace-nowrap">NT$ 1,642</td>
+                <td class="py-3.5 px-3 text-right font-bold text-stone-900 whitespace-nowrap cost-cell" data-unit="1642">NT$ 1,642</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr class="bg-emerald-50/95 border-t-2 border-emeraldLuxury/30">
+                <td colspan="2" class="py-4 px-3 font-extrabold text-emeraldLuxury text-sm sm:text-base rounded-bl-2xl">
+                  固定行前費用小計
+                </td>
+                <td class="py-4 px-3 text-right font-extrabold text-emeraldLuxury text-sm sm:text-base whitespace-nowrap">
+                  NT$ 23,395
+                </td>
+                <td id="fixed-total-display" class="py-4 px-3 text-right font-black text-lg sm:text-xl text-emeraldLuxury whitespace-nowrap rounded-br-2xl">
+                  NT$ 23,395
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+
+      <!-- Custom Extra Expenses Tracker (Saved to localStorage) -->
+      <section class="bg-white rounded-3xl p-5 sm:p-7 border border-stone-200/90 shadow-sm space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-stone-100 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-goldAccent">Extra Expenses Tracker</span>
+            <h3 class="text-lg sm:text-xl font-extrabold text-stone-900 mt-0.5">自訂額外花費紀錄區（當地餐飲 / 交通 / 門票 / 購物）</h3>
+            <p class="text-xs sm:text-sm text-stone-500 mt-1">新增的預估或實際花費（台幣計價）會自動儲存於瀏覽器，並與上方固定費用加總。</p>
+          </div>
+          <div class="bg-amber-50 border border-amber-200 px-4 py-2.5 rounded-2xl text-right self-start sm:self-center">
+            <p class="text-[11px] font-bold text-amber-800">額外花費加總</p>
+            <p id="extra-total-display" class="text-lg font-black text-goldAccent">NT$ 0</p>
+          </div>
+        </div>
+
+        <!-- Add Extra Expense Form -->
+        <form id="extra-expense-form" class="grid grid-cols-1 sm:grid-cols-12 gap-2.5">
+          <select id="extra-category" class="sm:col-span-3 px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-emeraldLuxury/30 text-sm font-semibold text-stone-700">
+            <option value="餐飲美食">🍜 餐飲美食</option>
+            <option value="市區交通">🚕 市區交通 / 機場快線</option>
+            <option value="景點門票">🎟️ 景點門票（雙峰塔/吉隆坡塔）</option>
+            <option value="伴手禮購物">🛍️ 伴手禮 / 購物</option>
+            <option value="網卡保險">📱 網卡 / 旅平險</option>
+          </select>
+          <input type="text" id="extra-name" placeholder="項目名稱（例如：7天餐飲預算、Grab叫車）" required
+                 class="sm:col-span-5 px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-emeraldLuxury/30 text-sm" />
+          <input type="number" id="extra-amount" placeholder="台幣金額 (NT$)" min="1" step="1" required
+                 class="sm:col-span-2 px-3.5 py-2.5 rounded-xl border border-stone-200 bg-stone-50 focus:bg-white focus:outline-none focus:ring-2 focus:ring-emeraldLuxury/30 text-sm" />
+          <button type="submit" class="sm:col-span-2 px-4 py-2.5 rounded-xl bg-emeraldLuxury hover:bg-emeraldDeep text-white font-bold text-sm transition">
+            <i class="fa-solid fa-plus mr-1"></i>新增
+          </button>
+        </form>
+
+        <!-- Extra Expense List -->
+        <div id="extra-expense-list" class="space-y-2">
+          <!-- Populated dynamically via JS -->
+        </div>
+
+        <!-- Grand Total Banner (Fixed Group Total + Extra Expenses) -->
+        <div class="bg-emeraldDeep text-white rounded-2xl p-4 sm:p-5 flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <p class="text-xs text-amber-300 font-bold uppercase tracking-wider">Estimated Grand Total</p>
+            <p class="text-sm sm:text-base font-bold text-emerald-100 mt-0.5">
+              預估總花費（<span id="grand-pax-label">1 人</span>固定費用 ＋ 自訂額外花費）
+            </p>
+          </div>
+          <div id="grand-total-display" class="text-2xl sm:text-3xl font-black text-amber-400">
+            NT$ 23,395
+          </div>
+        </div>
+
+        <!-- Auto-Saving Budget Notes -->
+        <div class="bg-stone-50 rounded-2xl p-4 border border-stone-200/80 space-y-2">
+          <div class="flex items-center justify-between">
+            <label for="budget-notes" class="text-xs font-bold text-stone-700 flex items-center gap-1.5">
+              <i class="fa-solid fa-pen-to-square text-goldAccent"></i>
+              <span>費用與分帳備註（自動儲存於本機瀏覽器）</span>
+            </label>
+            <span id="note-saved-hint" class="text-[11px] text-emerald-700 font-semibold opacity-0 transition-opacity">✓ 已自動儲存</span>
+          </div>
+          <textarea id="budget-notes" rows="2"
+                    placeholder="可記錄刷卡代墊明細、Klook 訂單編號、馬幣匯率或換匯規劃（例如：1 MYR ≈ 7.3 TWD，每人預計換 RM 800 現金）..."
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-stone-200 bg-white focus:outline-none focus:ring-2 focus:ring-emeraldLuxury/30 focus:border-emeraldLuxury text-xs sm:text-sm text-stone-700"></textarea>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 3: 🧳 行前清單 (PACKING CHECKLIST & APRIL TIPS)                   -->
+    <!-- ===================================================================== -->
+    <div id="panel-checklist" role="tabpanel" aria-labelledby="tab-btn-checklist" class="tab-panel hidden space-y-6">
+
+      <!-- Categorized Interactive Checklist Card -->
+      <section class="bg-white rounded-3xl p-5 sm:p-7 border border-stone-200/90 shadow-sm space-y-6">
+        <!-- Header & Progress Bar -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-stone-100 pb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-goldAccent">Categorized Packing List</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-stone-900 mt-0.5">行前準備與隨身分類清單</h2>
+            <p class="text-xs sm:text-sm text-stone-500 mt-1">勾選狀態自動儲存於本機瀏覽器，出發前與返台打包都能隨時核對。</p>
+          </div>
+
+          <div class="flex items-center gap-3 self-start sm:self-center">
+            <div class="text-right">
+              <span id="checklist-count" class="text-sm font-extrabold text-emeraldLuxury">0 / 16 已完成 (0%)</span>
+              <div class="w-36 h-2.5 bg-stone-100 rounded-full overflow-hidden mt-1">
+                <div id="checklist-bar" class="h-full bg-goldAccent transition-all duration-300" style="width: 0%"></div>
+              </div>
+            </div>
+            <button type="button" onclick="resetChecklist()" class="no-print px-3.5 py-2 rounded-xl border border-stone-200 hover:bg-stone-100 text-xs font-bold text-stone-600 transition">
+              <i class="fa-solid fa-rotate-left mr-1"></i>重設勾選
+            </button>
+          </div>
+        </div>
+
+        <!-- Categorized Groups Container -->
+        <div id="checklist-categories" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- Populated dynamically via JS -->
+        </div>
+
+        <!-- Add Custom Checklist Item Form -->
+        <form id="add-item-form" class="no-print bg-stone-50 p-4 rounded-2xl border border-stone-200/80 flex flex-col sm:flex-row gap-2.5">
+          <select id="new-item-category" class="px-3.5 py-2.5 rounded-xl border border-stone-200 bg-white focus:outline-none focus:ring-2 focus:ring-emeraldLuxury/30 text-sm font-semibold text-stone-700">
+            <option value="docs">🛂 重要證件與入境</option>
+            <option value="finance">💳 金融與通訊</option>
+            <option value="clothing">👕 衣物與天氣裝備</option>
+            <option value="electronics" selected>🔌 電子與隨身用品</option>
+          </select>
+          <input type="text" id="new-item-input" placeholder="自行新增清單項目（例如：隱形眼鏡、頸枕、化妝包）..."
+                 class="flex-1 px-4 py-2.5 rounded-xl border border-stone-200 bg-white focus:outline-none focus:ring-2 focus:ring-emeraldLuxury/30 focus:border-emeraldLuxury text-sm" />
+          <button type="submit" class="px-5 py-2.5 rounded-xl bg-emeraldLuxury hover:bg-emeraldDeep text-white font-bold text-sm transition shrink-0">
+            <i class="fa-solid fa-plus mr-1"></i>新增項目
+          </button>
+        </form>
+      </section>
+
+      <!-- Practical Travel Tips for April in Kuala Lumpur -->
+      <section aria-labelledby="tips-heading" class="space-y-4">
+        <div class="flex items-center gap-2.5">
+          <span class="w-8 h-8 rounded-xl bg-emeraldLuxury text-amber-300 flex items-center justify-center text-sm">
+            <i class="fa-solid fa-lightbulb"></i>
+          </span>
+          <h2 id="tips-heading" class="text-xl sm:text-2xl font-extrabold text-stone-900">吉隆坡四月旅遊實用提醒</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <!-- Tip 1: Climate -->
+          <div class="bg-white rounded-3xl p-5 border border-stone-200/90 shadow-sm space-y-2.5">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-2xl bg-amber-100 text-goldAccent flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-cloud-sun-rain"></i>
+              </div>
+              <h3 class="font-bold text-base text-stone-900">四月季風轉換期氣候</h3>
+            </div>
+            <p class="text-sm text-stone-600 leading-relaxed">
+              白天炎熱（約 32–34°C），午後常有 1–2 小時短暫雷陣雨。建議隨身攜帶摺疊晴雨傘與透氣短袖；室內商場冷氣強且 <strong class="text-stone-800">雲頂高原氣溫僅 16–22°C</strong>，務必準備薄外套。
+            </p>
+          </div>
+
+          <!-- Tip 2: Food & Spice -->
+          <div class="bg-white rounded-3xl p-5 border border-stone-200/90 shadow-sm space-y-2.5">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-2xl bg-emerald-100 text-emeraldLuxury flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-pepper-hot"></i>
+              </div>
+              <h3 class="font-bold text-base text-stone-900">飲食辣度與茶室習慣</h3>
+            </div>
+            <p class="text-sm text-stone-600 leading-relaxed">
+              椰漿飯與馬來料理常附帶香辣的 <strong class="text-stone-800">參巴醬 (Sambal)</strong>，不吃辣可請店家少辣或醬料分開放。在傳統華人茶餐室用餐時，點一杯拉茶、薏米水或白咖啡搭配餐點是當地常見文化。
+            </p>
+          </div>
+
+          <!-- Tip 3: Grab App -->
+          <div class="bg-white rounded-3xl p-5 border border-stone-200/90 shadow-sm space-y-2.5">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-2xl bg-sky-100 text-sky-700 flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-taxi"></i>
+              </div>
+              <h3 class="font-bold text-base text-stone-900">Grab 叫車與尖峰交通</h3>
+            </div>
+            <p class="text-sm text-stone-600 leading-relaxed">
+              吉隆坡車資親民，強烈建議在台灣先下載 <strong class="text-stone-800">Grab App</strong> 並綁定海外回饋信用卡，車資透明不怕繞路；平日 17:00–19:30 下班尖峰易塞車，移動請多預留 15–20 分鐘。
+            </p>
+          </div>
+
+          <!-- Tip 4: Safety & Etiquette -->
+          <div class="bg-white rounded-3xl p-5 border border-stone-200/90 shadow-sm space-y-2.5">
+            <div class="flex items-center gap-3">
+              <div class="w-10 h-10 rounded-2xl bg-rose-100 text-rose-700 flex items-center justify-center text-lg shrink-0">
+                <i class="fa-solid fa-shield-halved"></i>
+              </div>
+              <h3 class="font-bold text-base text-stone-900">治安與宗教場所禮儀</h3>
+            </div>
+            <p class="text-sm text-stone-600 leading-relaxed">
+              武吉免登與夜市人潮眾多，手機與隨身包建議斜背並留意財物，避免在馬路邊低頭滑手機。參觀 <strong class="text-stone-800">黑風洞與粉紅清真寺</strong> 需遵守服裝規範（過膝長褲/長裙，清真寺門口可免費租借長袍）。
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
 
   </main>
 
   <!-- FOOTER -->
-  <footer class="border-t border-stone-200 bg-white py-8 mt-12 text-center text-xs sm:text-sm text-stone-500">
-    <div class="max-w-5xl mx-auto px-4 space-y-2">
-      <p class="font-bold text-stone-700">2026 吉隆坡 7 天 6 夜自由行攻略 ・ 4/4 – 4/10</p>
-      <p>住宿基地：Urban Suites @ Swiss Garden Residence ｜ 祝旅途平安順心、大啖南洋美食！</p>
+  <footer class="border-t border-stone-200 bg-white py-8 mt-10 text-center text-xs sm:text-sm text-stone-500">
+    <div class="max-w-5xl mx-auto px-4 space-y-1.5">
+      <p class="font-bold text-stone-700">2026 吉隆坡 7 天 6 夜順路自由行手冊 ・ 2026/4/4 – 4/10</p>
+      <p>住宿基地：Urban Suites @ Swiss Garden Residence ｜ 祝旅途順心愉快！</p>
     </div>
   </footer>
 
   <!-- JAVASCRIPT LOGIC -->
   <script>
-    // Default travel checklist items tailored for Malaysia / Kuala Lumpur
-    const DEFAULT_CHECKLIST = [
-      { id: 'item-1', text: '護照（效期需大於 6 個月）', checked: false },
-      { id: 'item-2', text: '填寫馬來西亞數位入境卡 (MDAC，出發前3天內)', checked: false },
-      { id: 'item-3', text: '來回電子機票＆飯店訂房確認單', checked: false },
-      { id: 'item-4', text: '馬來西亞網卡 / eSIM 開通設定', checked: false },
-      { id: 'item-5', text: '下載 Grab App 並完成信用卡綁定', checked: false },
-      { id: 'item-6', text: '英規三孔轉接頭（Type G）＆行動電源', checked: false },
-      { id: 'item-7', text: '晴雨兩用摺疊傘（防 4 月午後雷雨）', checked: false },
-      { id: 'item-8', text: '防曬乳、太陽眼鏡、防蚊液', checked: false },
-      { id: 'item-9', text: '薄外套（雲頂高原避暑與室內冷氣用）', checked: false },
-      { id: 'item-10', text: '過膝長褲/長裙（參觀黑風洞與清真寺）', checked: false },
-      { id: 'item-11', text: '個人常備藥品（腸胃藥、暈車藥、OK繃）', checked: false },
-      { id: 'item-12', text: '馬幣現金 (MYR) 與海外回饋信用卡', checked: false }
-    ];
-
-    const STORAGE_KEY = 'kl_trip_2026_checklist_v1';
-    let checklistData = [];
-
-    // Show non-intrusive toast message
+    // =========================================================================
+    // 1. TOAST HELPER (Non-intrusive notification replacing alert())
+    // =========================================================================
     function showToast(message) {
       const toast = document.getElementById('toast');
       const toastMsg = document.getElementById('toast-message');
@@ -765,10 +1061,306 @@
       }, 2200);
     }
 
-    // Load checklist from localStorage safely
+    // =========================================================================
+    // 2. PRIMARY TOP TAB NAVIGATION (With URL Hash Support)
+    // =========================================================================
+    const VALID_TABS = ['itinerary', 'budget', 'checklist'];
+
+    function switchMainTab(tabName, updateHash = true) {
+      if (!VALID_TABS.includes(tabName)) tabName = 'itinerary';
+
+      // Update Tab Buttons
+      document.querySelectorAll('.main-tab-btn').forEach((btn) => {
+        const isTarget = btn.getAttribute('data-tab') === tabName;
+        btn.setAttribute('aria-selected', isTarget ? 'true' : 'false');
+        if (isTarget) {
+          btn.classList.remove('bg-stone-100', 'text-stone-700', 'hover:bg-stone-200/80', 'font-bold');
+          btn.classList.add('bg-emeraldLuxury', 'text-white', 'shadow-sm', 'font-extrabold');
+        } else {
+          btn.classList.remove('bg-emeraldLuxury', 'text-white', 'shadow-sm', 'font-extrabold');
+          btn.classList.add('bg-stone-100', 'text-stone-700', 'hover:bg-stone-200/80', 'font-bold');
+        }
+      });
+
+      // Update Tab Panels with smooth fade-in animation
+      document.querySelectorAll('.tab-panel').forEach((panel) => {
+        if (panel.id === `panel-${tabName}`) {
+          panel.classList.remove('hidden');
+          panel.classList.remove('tab-panel-animate');
+          void panel.offsetWidth; // trigger reflow for animation
+          panel.classList.add('tab-panel-animate');
+        } else {
+          panel.classList.add('hidden');
+        }
+      });
+
+      if (updateHash && window.location.hash !== `#${tabName}`) {
+        history.replaceState(null, '', `#${tabName}`);
+      }
+    }
+
+    document.querySelectorAll('.main-tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const targetTab = btn.getAttribute('data-tab');
+        switchMainTab(targetTab, true);
+      });
+    });
+
+    window.addEventListener('hashchange', () => {
+      const hashTab = window.location.hash.replace('#', '');
+      if (VALID_TABS.includes(hashTab)) {
+        switchMainTab(hashTab, false);
+      }
+    });
+
+    // =========================================================================
+    // 3. DAY FILTER PILLS IN ITINERARY TAB
+    // =========================================================================
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const dayCards = document.querySelectorAll('.day-card');
+
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = btn.getAttribute('data-filter');
+
+        filterButtons.forEach((b) => {
+          b.classList.remove('bg-emeraldLuxury', 'text-white', 'shadow-sm', 'font-bold');
+          b.classList.add('bg-stone-100', 'text-stone-700', 'font-semibold');
+        });
+        btn.classList.remove('bg-stone-100', 'text-stone-700', 'font-semibold');
+        btn.classList.add('bg-emeraldLuxury', 'text-white', 'shadow-sm', 'font-bold');
+
+        dayCards.forEach((card) => {
+          if (target === 'all' || card.id === target) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        if (target !== 'all') {
+          const navHeight = document.getElementById('main-tab-nav').offsetHeight || 64;
+          const containerTop = document.getElementById('itinerary-container').offsetTop - navHeight - 12;
+          window.scrollTo({ top: containerTop, behavior: 'smooth' });
+        }
+      });
+    });
+
+    // =========================================================================
+    // 4. BUDGET CALCULATOR, EXTRA EXPENSES & AUTO-SAVE NOTES
+    // =========================================================================
+    const UNIT_FIXED_TOTAL = 23395; // 12402 + 7200 + 2151 + 1642
+    const EXTRA_EXPENSES_KEY = 'kl_trip_2026_extra_expenses_v1';
+    const NOTES_KEY = 'kl_trip_2026_budget_notes_v1';
+
+    let selectedPax = 1;
+    let extraExpenses = [];
+
+    function loadExtraExpenses() {
+      try {
+        const saved = localStorage.getItem(EXTRA_EXPENSES_KEY);
+        if (saved) {
+          const parsed = JSON.parse(saved);
+          if (Array.isArray(parsed)) {
+            extraExpenses = parsed;
+            return;
+          }
+        }
+      } catch (e) {
+        console.warn('無法讀取額外花費紀錄', e);
+      }
+      extraExpenses = [];
+    }
+
+    function saveExtraExpenses() {
+      try {
+        localStorage.setItem(EXTRA_EXPENSES_KEY, JSON.stringify(extraExpenses));
+      } catch (e) {
+        console.warn('無法儲存額外花費紀錄', e);
+      }
+    }
+
+    function updateBudgetTotals() {
+      const fixedGroupTotal = UNIT_FIXED_TOTAL * selectedPax;
+      const extraTotal = extraExpenses.reduce((sum, item) => sum + (Number(item.amount) || 0), 0);
+      const grandTotal = fixedGroupTotal + extraTotal;
+
+      document.getElementById('pax-col-header').textContent = `${selectedPax} 人`;
+      document.getElementById('grand-pax-label').textContent = `${selectedPax} 人`;
+
+      document.querySelectorAll('.cost-cell').forEach((cell) => {
+        const unit = parseInt(cell.getAttribute('data-unit'), 10) || 0;
+        cell.textContent = `NT$ ${(unit * selectedPax).toLocaleString('zh-TW')}`;
+      });
+
+      document.getElementById('fixed-total-display').textContent = `NT$ ${fixedGroupTotal.toLocaleString('zh-TW')}`;
+      document.getElementById('extra-total-display').textContent = `NT$ ${extraTotal.toLocaleString('zh-TW')}`;
+      document.getElementById('grand-total-display').textContent = `NT$ ${grandTotal.toLocaleString('zh-TW')}`;
+      document.getElementById('nav-budget-badge').textContent = `NT$${grandTotal.toLocaleString('zh-TW')}`;
+    }
+
+    function renderExtraExpenses() {
+      const listEl = document.getElementById('extra-expense-list');
+      listEl.innerHTML = '';
+
+      if (extraExpenses.length === 0) {
+        listEl.innerHTML = `
+          <div class="text-center py-4 px-3 rounded-2xl border border-dashed border-stone-200 text-xs sm:text-sm text-stone-400">
+            尚未新增額外花費項目，可透過上方欄位加入預估餐飲、Grab 交通或購物預算。
+          </div>
+        `;
+        updateBudgetTotals();
+        return;
+      }
+
+      extraExpenses.forEach((item) => {
+        const row = document.createElement('div');
+        row.className = 'flex items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-stone-50 border border-stone-200/80 text-sm';
+
+        const left = document.createElement('div');
+        left.className = 'flex flex-wrap items-center gap-2 min-w-0';
+        left.innerHTML = `
+          <span class="px-2.5 py-0.5 rounded-lg bg-emerald-100 text-emeraldLuxury text-xs font-bold shrink-0">${item.category}</span>
+          <span class="font-semibold text-stone-800 truncate">${item.name}</span>
+        `;
+
+        const right = document.createElement('div');
+        right.className = 'flex items-center gap-3 shrink-0';
+
+        const amtSpan = document.createElement('span');
+        amtSpan.className = 'font-extrabold text-stone-900';
+        amtSpan.textContent = `NT$ ${Number(item.amount).toLocaleString('zh-TW')}`;
+
+        const delBtn = document.createElement('button');
+        delBtn.type = 'button';
+        delBtn.className = 'text-stone-400 hover:text-rose-600 transition p-1';
+        delBtn.title = '刪除此筆花費';
+        delBtn.innerHTML = '<i class="fa-solid fa-trash-can text-xs"></i>';
+        delBtn.addEventListener('click', () => {
+          extraExpenses = extraExpenses.filter((e) => e.id !== item.id);
+          saveExtraExpenses();
+          renderExtraExpenses();
+          showToast('已刪除花費項目');
+        });
+
+        right.appendChild(amtSpan);
+        right.appendChild(delBtn);
+        row.appendChild(left);
+        row.appendChild(right);
+        listEl.appendChild(row);
+      });
+
+      updateBudgetTotals();
+    }
+
+    function initBudgetModule() {
+      // Pax buttons
+      document.querySelectorAll('.pax-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedPax = parseInt(btn.getAttribute('data-pax'), 10) || 1;
+          document.querySelectorAll('.pax-btn').forEach((b) => {
+            b.classList.remove('bg-emeraldLuxury', 'text-white', 'shadow-sm');
+            b.classList.add('text-stone-700', 'hover:bg-white');
+          });
+          btn.classList.remove('text-stone-700', 'hover:bg-white');
+          btn.classList.add('bg-emeraldLuxury', 'text-white', 'shadow-sm');
+          updateBudgetTotals();
+        });
+      });
+
+      // Add extra expense form
+      document.getElementById('extra-expense-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const category = document.getElementById('extra-category').value;
+        const nameInput = document.getElementById('extra-name');
+        const amountInput = document.getElementById('extra-amount');
+        const name = nameInput.value.trim();
+        const amount = parseInt(amountInput.value, 10);
+
+        if (!name || isNaN(amount) || amount <= 0) return;
+
+        extraExpenses.push({
+          id: 'exp-' + Date.now(),
+          category,
+          name,
+          amount
+        });
+
+        nameInput.value = '';
+        amountInput.value = '';
+        saveExtraExpenses();
+        renderExtraExpenses();
+        showToast('已新增額外花費紀錄');
+      });
+
+      // Auto-save notes
+      const notesInput = document.getElementById('budget-notes');
+      const savedHint = document.getElementById('note-saved-hint');
+      try {
+        const savedNotes = localStorage.getItem(NOTES_KEY);
+        if (savedNotes !== null) notesInput.value = savedNotes;
+      } catch (e) {
+        console.warn('無法讀取費用備註', e);
+      }
+
+      let noteTimer;
+      notesInput.addEventListener('input', () => {
+        clearTimeout(noteTimer);
+        noteTimer = setTimeout(() => {
+          try {
+            localStorage.setItem(NOTES_KEY, notesInput.value);
+            savedHint.classList.remove('opacity-0');
+            setTimeout(() => savedHint.classList.add('opacity-0'), 1800);
+          } catch (e) {
+            console.warn('無法儲存費用備註', e);
+          }
+        }, 400);
+      });
+
+      loadExtraExpenses();
+      renderExtraExpenses();
+    }
+
+    // =========================================================================
+    // 5. CATEGORIZED PACKING & TRAVEL CHECKLIST (LOCALSTORAGE)
+    // =========================================================================
+    const CHECKLIST_CATEGORIES = [
+      { id: 'docs', title: '重要證件與入境', icon: 'fa-passport', badgeColor: 'bg-emerald-100 text-emeraldLuxury' },
+      { id: 'finance', title: '金融與通訊', icon: 'fa-credit-card', badgeColor: 'bg-amber-100 text-amber-900' },
+      { id: 'clothing', title: '衣物與天氣裝備', icon: 'fa-shirt', badgeColor: 'bg-sky-100 text-sky-800' },
+      { id: 'electronics', title: '電子與隨身用品', icon: 'fa-plug', badgeColor: 'bg-rose-100 text-rose-800' }
+    ];
+
+    const DEFAULT_CHECKLIST = [
+      // 重要證件與入境
+      { id: 'doc-1', category: 'docs', text: '有效期 6 個月以上護照', checked: false },
+      { id: 'doc-2', category: 'docs', text: '出發前 3 天內填寫馬來西亞數位入境卡 MDAC', checked: false },
+      { id: 'doc-3', category: 'docs', text: '機票 / 飯店 / Klook 憑證電子檔與備份', checked: false },
+      { id: 'doc-4', category: 'docs', text: '海外旅平險保單', checked: false },
+      // 金融與通訊
+      { id: 'fin-1', category: 'finance', text: '馬幣現金 (MYR) 與外幣提款 / 海外回饋信用卡', checked: false },
+      { id: 'fin-2', category: 'finance', text: '馬來西亞網卡或 eSIM（確認開通方式）', checked: false },
+      { id: 'fin-3', category: 'finance', text: '下載 Grab 叫車與外送 App 並完成信用卡綁定', checked: false },
+      // 衣物與天氣裝備
+      { id: 'clo-1', category: 'clothing', text: '透氣短袖夏裝（應對 32–34°C 炎熱天氣）', checked: false },
+      { id: 'clo-2', category: 'clothing', text: '輕薄防曬外套（防曬＆商場冷氣房用）', checked: false },
+      { id: 'clo-3', category: 'clothing', text: '雲頂高原山區保暖薄長袖 / 外套（約 16–22°C）', checked: false },
+      { id: 'clo-4', category: 'clothing', text: '摺疊晴雨傘（防 4 月午後雷陣雨）', checked: false },
+      { id: 'clo-5', category: 'clothing', text: '好走的運動鞋 / 涼鞋（老街步行與彩虹階梯）', checked: false },
+      { id: 'clo-6', category: 'clothing', text: '防曬乳與太陽眼鏡', checked: false },
+      // 電子與隨身用品
+      { id: 'ele-1', category: 'electronics', text: '英規三孔轉接頭（Type G）', checked: false },
+      { id: 'ele-2', category: 'electronics', text: '行動電源（務必隨身攜帶登機，不可託運）', checked: false },
+      { id: 'ele-3', category: 'electronics', text: '個人常備藥品與腸胃藥、暈車藥', checked: false },
+      { id: 'ele-4', category: 'electronics', text: '隨身面紙與濕紙巾', checked: false }
+    ];
+
+    const CHECKLIST_STORAGE_KEY = 'kl_trip_2026_categorized_checklist_v2';
+    let checklistData = [];
+
     function loadChecklist() {
       try {
-        const saved = localStorage.getItem(STORAGE_KEY);
+        const saved = localStorage.getItem(CHECKLIST_STORAGE_KEY);
         if (saved) {
           const parsed = JSON.parse(saved);
           if (Array.isArray(parsed) && parsed.length > 0) {
@@ -777,90 +1369,108 @@
           }
         }
       } catch (e) {
-        console.warn('無法讀取 localStorage，使用預設清單', e);
+        console.warn('無法讀取行前清單', e);
       }
       checklistData = JSON.parse(JSON.stringify(DEFAULT_CHECKLIST));
     }
 
-    // Save checklist to localStorage safely
     function saveChecklist() {
       try {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(checklistData));
+        localStorage.setItem(CHECKLIST_STORAGE_KEY, JSON.stringify(checklistData));
       } catch (e) {
-        console.warn('無法儲存至 localStorage', e);
+        console.warn('無法儲存行前清單', e);
       }
     }
 
-    // Render checklist items & update progress indicators
     function renderChecklist() {
-      const container = document.getElementById('checklist-items');
+      const container = document.getElementById('checklist-categories');
       container.innerHTML = '';
 
-      checklistData.forEach((item) => {
-        const label = document.createElement('label');
-        label.className = `flex items-center justify-between gap-2 p-3.5 rounded-2xl border cursor-pointer transition select-none ${
-          item.checked
-            ? 'bg-emerald-50/70 border-emerald-200 text-stone-400'
-            : 'bg-stone-50/70 hover:bg-stone-100/80 border-stone-200/80 text-stone-800'
-        }`;
+      CHECKLIST_CATEGORIES.forEach((cat) => {
+        const catItems = checklistData.filter((item) => item.category === cat.id);
+        const catDone = catItems.filter((item) => item.checked).length;
 
-        const leftWrap = document.createElement('div');
-        leftWrap.className = 'flex items-center gap-3 min-w-0';
+        const card = document.createElement('div');
+        card.className = 'bg-stone-50/70 rounded-2xl p-4 sm:p-5 border border-stone-200/80 space-y-3';
 
-        const checkbox = document.createElement('input');
-        checkbox.type = 'checkbox';
-        checkbox.checked = item.checked;
-        checkbox.className = 'w-5 h-5 rounded-md accent-emerald-800 cursor-pointer shrink-0';
-        checkbox.addEventListener('change', () => toggleChecklistItem(item.id));
+        const header = document.createElement('div');
+        header.className = 'flex items-center justify-between gap-2 pb-2 border-b border-stone-200/70';
+        header.innerHTML = `
+          <div class="flex items-center gap-2.5">
+            <span class="w-8 h-8 rounded-xl ${cat.badgeColor} flex items-center justify-center text-sm">
+              <i class="fa-solid ${cat.icon}"></i>
+            </span>
+            <h3 class="font-extrabold text-base text-stone-900">${cat.title}</h3>
+          </div>
+          <span class="text-xs font-bold text-stone-500">${catDone} / ${catItems.length}</span>
+        `;
+        card.appendChild(header);
 
-        const span = document.createElement('span');
-        span.className = `text-sm font-medium leading-snug ${item.checked ? 'line-through' : ''}`;
-        span.textContent = item.text;
+        const list = document.createElement('div');
+        list.className = 'space-y-2';
 
-        leftWrap.appendChild(checkbox);
-        leftWrap.appendChild(span);
-        label.appendChild(leftWrap);
+        catItems.forEach((item) => {
+          const label = document.createElement('label');
+          label.className = `flex items-center justify-between gap-2 p-2.5 rounded-xl border cursor-pointer transition select-none ${
+            item.checked
+              ? 'bg-emerald-50/80 border-emerald-200 text-stone-400'
+              : 'bg-white hover:bg-stone-100/70 border-stone-200/80 text-stone-800'
+          }`;
 
-        // Allow deleting custom-added items
-        if (item.custom) {
-          const delBtn = document.createElement('button');
-          delBtn.type = 'button';
-          delBtn.className = 'no-print text-stone-400 hover:text-rose-600 p-1 transition';
-          delBtn.innerHTML = '<i class="fa-solid fa-xmark text-xs"></i>';
-          delBtn.title = '刪除此項目';
-          delBtn.addEventListener('click', (e) => {
-            e.preventDefault();
-            deleteChecklistItem(item.id);
+          const leftWrap = document.createElement('div');
+          leftWrap.className = 'flex items-center gap-2.5 min-w-0';
+
+          const checkbox = document.createElement('input');
+          checkbox.type = 'checkbox';
+          checkbox.checked = item.checked;
+          checkbox.className = 'w-4 h-4 rounded accent-emerald-800 cursor-pointer shrink-0';
+          checkbox.addEventListener('change', () => {
+            checklistData = checklistData.map((i) =>
+              i.id === item.id ? { ...i, checked: !i.checked } : i
+            );
+            saveChecklist();
+            renderChecklist();
           });
-          label.appendChild(delBtn);
-        }
 
-        container.appendChild(label);
+          const span = document.createElement('span');
+          span.className = `text-xs sm:text-sm font-medium leading-snug ${item.checked ? 'line-through' : ''}`;
+          span.textContent = item.text;
+
+          leftWrap.appendChild(checkbox);
+          leftWrap.appendChild(span);
+          label.appendChild(leftWrap);
+
+          if (item.custom) {
+            const delBtn = document.createElement('button');
+            delBtn.type = 'button';
+            delBtn.className = 'no-print text-stone-400 hover:text-rose-600 p-1 transition';
+            delBtn.innerHTML = '<i class="fa-solid fa-xmark text-xs"></i>';
+            delBtn.title = '刪除此自訂項目';
+            delBtn.addEventListener('click', (e) => {
+              e.preventDefault();
+              checklistData = checklistData.filter((i) => i.id !== item.id);
+              saveChecklist();
+              renderChecklist();
+              showToast('已移除自訂項目');
+            });
+            label.appendChild(delBtn);
+          }
+
+          list.appendChild(label);
+        });
+
+        card.appendChild(list);
+        container.appendChild(card);
       });
 
-      // Update progress metrics
+      // Update overall progress bar & navbar badge
       const total = checklistData.length;
       const done = checklistData.filter((i) => i.checked).length;
       const pct = total === 0 ? 0 : Math.round((done / total) * 100);
 
-      document.getElementById('checklist-count').textContent = `${done} / ${total} 已完成`;
+      document.getElementById('checklist-count').textContent = `${done} / ${total} 已完成 (${pct}%)`;
       document.getElementById('checklist-bar').style.width = `${pct}%`;
       document.getElementById('nav-progress-badge').textContent = `${pct}%`;
-    }
-
-    function toggleChecklistItem(id) {
-      checklistData = checklistData.map((item) =>
-        item.id === id ? { ...item, checked: !item.checked } : item
-      );
-      saveChecklist();
-      renderChecklist();
-    }
-
-    function deleteChecklistItem(id) {
-      checklistData = checklistData.filter((item) => item.id !== id);
-      saveChecklist();
-      renderChecklist();
-      showToast('已移除自訂項目');
     }
 
     function resetChecklist() {
@@ -870,15 +1480,16 @@
       showToast('已重設為預設清單');
     }
 
-    // Handle adding custom checklist items
     document.getElementById('add-item-form').addEventListener('submit', (e) => {
       e.preventDefault();
+      const catSelect = document.getElementById('new-item-category');
       const input = document.getElementById('new-item-input');
       const val = input.value.trim();
       if (!val) return;
 
       checklistData.push({
         id: 'custom-' + Date.now(),
+        category: catSelect.value,
         text: val,
         checked: false,
         custom: true
@@ -886,44 +1497,22 @@
       input.value = '';
       saveChecklist();
       renderChecklist();
-      showToast('已新增至檢查清單');
+      showToast('已新增至行前清單');
     });
 
-    // Day Filter Tabs Logic
-    const filterButtons = document.querySelectorAll('.filter-btn');
-    const dayCards = document.querySelectorAll('.day-card');
-
-    filterButtons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const target = btn.getAttribute('data-filter');
-
-        // Update active button styles
-        filterButtons.forEach((b) => {
-          b.classList.remove('bg-emeraldLuxury', 'text-white', 'shadow-sm', 'font-bold');
-          b.classList.add('bg-stone-100', 'text-stone-700', 'font-semibold');
-        });
-        btn.classList.remove('bg-stone-100', 'text-stone-700', 'font-semibold');
-        btn.classList.add('bg-emeraldLuxury', 'text-white', 'shadow-sm', 'font-bold');
-
-        // Filter cards
-        dayCards.forEach((card) => {
-          if (target === 'all' || card.id === target) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
-          }
-        });
-
-        // Smooth scroll to itinerary top if filtered
-        if (target !== 'all') {
-          const containerTop = document.getElementById('itinerary-container').offsetTop - 75;
-          window.scrollTo({ top: containerTop, behavior: 'smooth' });
-        }
-      });
-    });
-
-    // Initialize on load
+    // =========================================================================
+    // 6. INITIALIZE APPLICATION ON DOM READY
+    // =========================================================================
     window.addEventListener('DOMContentLoaded', () => {
+      // Restore active tab from URL hash if present
+      const initialHash = window.location.hash.replace('#', '');
+      if (VALID_TABS.includes(initialHash)) {
+        switchMainTab(initialHash, false);
+      } else {
+        switchMainTab('itinerary', false);
+      }
+
+      initBudgetModule();
       loadChecklist();
       renderChecklist();
     });
